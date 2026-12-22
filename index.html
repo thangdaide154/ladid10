@@ -72,7 +72,7 @@
     .pop-in { animation: popIn 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
   </style>
 
-  <!-- Meta Pixel Code -->
+  <!-- Meta Pixel Code (ID: 848369494792522) -->
   <script>
     (function initPixel() {
       const savedPixel = localStorage.getItem('rowanto_d10_fb_pixel_id');
@@ -128,8 +128,8 @@
               Chỉ còn <span id="stock-count-pinned" class="inline-block bg-red-600 text-white font-black px-1.5 py-0.5 rounded tabular-nums leading-none">8</span> máy D10 Plus giá <span class="text-orange-400 font-extrabold">1.950K</span>
             </span>
           </div>
-          <a href="#lixi-section" onclick="trackCTAClick('Pinned Stock Bar')" class="shrink-0 bg-gradient-to-r from-red-600 to-orange-500 text-white text-[10.5px] font-black px-2.5 py-1 rounded-lg shadow">
-            Bốc Lì Xì
+          <a href="#order-section" onclick="trackCTAClick('Pinned Stock Bar')" class="shrink-0 bg-gradient-to-r from-red-600 to-orange-500 text-white text-[10.5px] font-black px-2.5 py-1 rounded-lg shadow">
+            Giữ Suất
           </a>
         </div>
         <div class="w-full h-1 bg-white/15">
@@ -177,9 +177,9 @@
             <p class="text-[10px] text-amber-300 font-bold uppercase tracking-wider">🎁 Ưu đãi hôm nay</p>
             <p class="text-[12px] font-extrabold">Bốc Lì Xì 50K–100K hoặc Freeship</p>
           </div>
-          <a href="#lixi-section" onclick="trackCTAClick('Hero Overlay')" class="shrink-0 bg-gradient-to-r from-red-600 to-orange-500 hover:opacity-95 text-white text-[11px] font-black px-3 py-1.5 rounded-lg shadow">
+          <button type="button" onclick="openLixiModal(); trackCTAClick('Hero Overlay')" class="shrink-0 bg-gradient-to-r from-red-600 to-orange-500 hover:opacity-95 text-white text-[11px] font-black px-3 py-1.5 rounded-lg shadow">
             BỐC LÌ XÌ
-          </a>
+          </button>
         </div>
       </div>
 
@@ -224,8 +224,8 @@
           </div>
         </div>
         <div class="mt-3 grid grid-cols-1 gap-2">
-          <a href="#lixi-section" onclick="trackCTAClick('Hero Lixi CTA')" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-red-600 via-orange-600 to-amber-500 text-white font-black text-[13.5px] shadow-lg shadow-orange-500/30 flex items-center justify-center gap-2 active:scale-[0.98] transition">
-            <span>🧧 BỐC THĂM LÌ XÌ &amp; NHẬN ƯU ĐÃI NGAY</span>
+          <a href="#order-section" onclick="trackCTAClick('Hero Price CTA')" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-red-600 via-orange-600 to-amber-500 text-white font-black text-[13.5px] shadow-lg shadow-orange-500/30 flex items-center justify-center gap-2 active:scale-[0.98] transition">
+            <span>ĐẶT NGAY – GIÁ CHỈ 1.950.000Đ</span>
             <span>→</span>
           </a>
         </div>
@@ -254,92 +254,6 @@
           <span id="stock-status-text">Đang có nhiều khách đặt giữ suất ưu đãi...</span>
           <span class="text-orange-300 font-bold"><span id="stock-count-mini">8</span>/8 suất cuối</span>
         </div>
-      </div>
-    </section>
-
-    <!-- 2B. CHƯƠNG TRÌNH BỐC THĂM LÌ XÌ TƯƠNG TÁC (50K - 100K HOẶC FREESHIP) -->
-    <section id="lixi-section" class="scroll-mt-24 px-4 py-6 bg-gradient-to-b from-[#8B0000] via-[#B91C1C] to-[#7F1D1D] text-white border-y-2 border-amber-400/70 relative overflow-hidden">
-      <div class="text-center relative z-10">
-        <span class="inline-flex items-center gap-1.5 bg-amber-400 text-[#0B132B] text-[10.5px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-md animate-pulse-soft">
-          🧧 CHƯƠNG TRÌNH TRI ÂN • 100% CÓ QUÀ
-        </span>
-        <h2 class="mt-2 text-[20px] font-black leading-snug text-amber-200 drop-shadow">
-          BỐC THĂM LÌ XÌ MAY MẮN
-        </h2>
-        <p class="mt-1 text-[12.5px] text-amber-50 leading-relaxed">
-          Chạm chọn <strong class="text-amber-300">1 bao lì xì bất kỳ</strong> để nhận ngay tiền mặt từ <strong class="text-amber-300">50.000đ – 100.000đ</strong> (trừ thẳng vào đơn) hoặc <strong class="text-amber-300">Freeship Toàn Quốc</strong>!
-        </p>
-      </div>
-
-      <!-- Khung 4 Bao Lì Xì -->
-      <div id="lixi-grid" class="mt-4 grid grid-cols-4 gap-2 relative z-10">
-        <button type="button" onclick="pickLixi(0)" data-lixi-idx="0" class="lixi-card group bg-gradient-to-b from-red-500 to-red-700 border-2 border-amber-300 rounded-2xl p-2 text-center shadow-lg active:scale-95 transition flex flex-col items-center justify-between min-h-[124px] animate-wiggle">
-          <div class="w-full h-3 bg-amber-400/90 rounded-t-lg -mt-1 mb-1"></div>
-          <div class="w-10 h-10 rounded-full bg-amber-300 text-red-700 font-black text-[18px] flex items-center justify-center shadow-inner border-2 border-amber-100">
-            福
-          </div>
-          <div class="mt-1.5">
-            <span class="block text-[11px] font-black text-amber-200">LÌ XÌ #1</span>
-            <span class="inline-block mt-1 bg-amber-400 text-[#0B132B] text-[9.5px] font-black px-2 py-0.5 rounded-full">Mở Ngay</span>
-          </div>
-        </button>
-
-        <button type="button" onclick="pickLixi(1)" data-lixi-idx="1" class="lixi-card group bg-gradient-to-b from-red-500 to-red-700 border-2 border-amber-300 rounded-2xl p-2 text-center shadow-lg active:scale-95 transition flex flex-col items-center justify-between min-h-[124px] animate-wiggle" style="animation-delay: 0.2s;">
-          <div class="w-full h-3 bg-amber-400/90 rounded-t-lg -mt-1 mb-1"></div>
-          <div class="w-10 h-10 rounded-full bg-amber-300 text-red-700 font-black text-[18px] flex items-center justify-center shadow-inner border-2 border-amber-100">
-            祿
-          </div>
-          <div class="mt-1.5">
-            <span class="block text-[11px] font-black text-amber-200">LÌ XÌ #2</span>
-            <span class="inline-block mt-1 bg-amber-400 text-[#0B132B] text-[9.5px] font-black px-2 py-0.5 rounded-full">Mở Ngay</span>
-          </div>
-        </button>
-
-        <button type="button" onclick="pickLixi(2)" data-lixi-idx="2" class="lixi-card group bg-gradient-to-b from-red-500 to-red-700 border-2 border-amber-300 rounded-2xl p-2 text-center shadow-lg active:scale-95 transition flex flex-col items-center justify-between min-h-[124px] animate-wiggle" style="animation-delay: 0.4s;">
-          <div class="w-full h-3 bg-amber-400/90 rounded-t-lg -mt-1 mb-1"></div>
-          <div class="w-10 h-10 rounded-full bg-amber-300 text-red-700 font-black text-[18px] flex items-center justify-center shadow-inner border-2 border-amber-100">
-            壽
-          </div>
-          <div class="mt-1.5">
-            <span class="block text-[11px] font-black text-amber-200">LÌ XÌ #3</span>
-            <span class="inline-block mt-1 bg-amber-400 text-[#0B132B] text-[9.5px] font-black px-2 py-0.5 rounded-full">Mở Ngay</span>
-          </div>
-        </button>
-
-        <button type="button" onclick="pickLixi(3)" data-lixi-idx="3" class="lixi-card group bg-gradient-to-b from-red-500 to-red-700 border-2 border-amber-300 rounded-2xl p-2 text-center shadow-lg active:scale-95 transition flex flex-col items-center justify-between min-h-[124px] animate-wiggle" style="animation-delay: 0.6s;">
-          <div class="w-full h-3 bg-amber-400/90 rounded-t-lg -mt-1 mb-1"></div>
-          <div class="w-10 h-10 rounded-full bg-amber-300 text-red-700 font-black text-[18px] flex items-center justify-center shadow-inner border-2 border-amber-100">
-            安
-          </div>
-          <div class="mt-1.5">
-            <span class="block text-[11px] font-black text-amber-200">LÌ XÌ #4</span>
-            <span class="inline-block mt-1 bg-amber-400 text-[#0B132B] text-[9.5px] font-black px-2 py-0.5 rounded-full">Mở Ngay</span>
-          </div>
-        </button>
-      </div>
-
-      <!-- Khung Kết Quả Lì Xì (ẩn cho đến khi khách bấm mở bao) -->
-      <div id="lixi-result-box" class="hidden mt-4 bg-white text-[#0B132B] rounded-2xl p-3.5 border-2 border-amber-400 shadow-xl pop-in relative z-10">
-        <div class="flex items-start gap-3">
-          <div class="w-11 h-11 rounded-xl bg-red-100 text-red-600 flex items-center justify-center text-2xl shrink-0">🎉</div>
-          <div class="flex-1 min-w-0">
-            <p class="text-[11px] font-extrabold uppercase text-red-600">Chúc mừng bạn đã bốc trúng!</p>
-            <h3 id="lixi-result-title" class="text-[16px] font-black text-[#0B132B] leading-snug"></h3>
-            <p id="lixi-result-desc" class="text-[12px] text-slate-600 mt-0.5 leading-snug"></p>
-          </div>
-        </div>
-        <a href="#order-section" onclick="trackCTAClick('Lixi Result CTA')" class="mt-3 w-full py-3 rounded-xl bg-gradient-to-r from-orange-500 via-orange-600 to-red-600 text-white font-black text-[13px] flex items-center justify-center gap-1.5 shadow-md">
-          <span>ÁP DỤNG ƯU ĐÃI &amp; ĐẶT HÀNG NGAY</span>
-          <span>↓</span>
-        </a>
-      </div>
-
-      <!-- Danh sách cơ cấu giải thưởng minh bạch -->
-      <div class="mt-3.5 grid grid-cols-2 gap-1.5 text-[10.5px] font-bold text-amber-100 relative z-10">
-        <div class="bg-black/25 border border-amber-300/30 rounded-xl px-2.5 py-1.5">🧧 Lì Xì 100.000đ tiền mặt</div>
-        <div class="bg-black/25 border border-amber-300/30 rounded-xl px-2.5 py-1.5">🧧 Lì Xì 70.000đ tiền mặt</div>
-        <div class="bg-black/25 border border-amber-300/30 rounded-xl px-2.5 py-1.5">🧧 Lì Xì 50.000đ tiền mặt</div>
-        <div class="bg-black/25 border border-amber-300/30 rounded-xl px-2.5 py-1.5">🚚 Miễn Phí Ship Toàn Quốc</div>
       </div>
     </section>
 
@@ -795,9 +709,9 @@
               <p class="text-[11.5px] font-black text-red-700">🧧 Bạn chưa bốc Lì Xì may mắn!</p>
               <p class="text-[11px] text-slate-600">Bốc để nhận ngay 50K–100K hoặc Freeship.</p>
             </div>
-            <a href="#lixi-section" onclick="trackCTAClick('Form Lixi Prompt')" class="shrink-0 bg-red-600 hover:bg-red-700 text-white text-[11px] font-black px-3 py-2 rounded-lg shadow">
+            <button type="button" onclick="openLixiModal(); trackCTAClick('Form Lixi Prompt')" class="shrink-0 bg-red-600 hover:bg-red-700 text-white text-[11px] font-black px-3 py-2 rounded-lg shadow">
               Bốc Ngay
-            </a>
+            </button>
           </div>
           <div id="form-lixi-claimed" class="hidden flex items-center justify-between gap-2">
             <div class="min-w-0">
@@ -920,14 +834,14 @@
       </p>
     </footer>
 
-    <!-- THANH STICKY BOTTOM CTA CHO ĐIỆN THOẠI -->
+    <!-- THANH STICKY BOTTOM CTA CHO ĐIỆN THOẠI (Gọi Tư Vấn bên trái) -->
     <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 px-3 py-2.5 shadow-[0_-6px_20px_rgba(0,0,0,0.08)] flex items-center gap-2.5">
-      <a href="#order-section" id="sticky-cta-btn" onclick="trackCTAClick('Sticky Bottom Form')" class="flex-1 py-3 rounded-xl bg-gradient-to-r from-orange-500 via-orange-600 to-red-600 text-white font-black text-[12.5px] text-center shadow-md shadow-orange-500/25 active:scale-[0.98] transition">
-        CHỈ 1.950K • BỐC LÌ XÌ 50K–100K
-      </a>
       <a href="tel:0977159662" id="sticky-hotline" class="shrink-0 px-3.5 py-3 rounded-xl bg-[#0B132B] text-white font-bold text-[12px] flex items-center gap-1.5 active:scale-[0.98] transition">
         <span>📞</span>
         <span>Gọi Tư Vấn</span>
+      </a>
+      <a href="#order-section" id="sticky-cta-btn" onclick="trackCTAClick('Sticky Bottom Form')" class="flex-1 py-3 rounded-xl bg-gradient-to-r from-orange-500 via-orange-600 to-red-600 text-white font-black text-[12.5px] text-center shadow-md shadow-orange-500/25 active:scale-[0.98] transition">
+        CHỈ 1.950K • ĐẶT HÀNG NGAY
       </a>
     </div>
 
@@ -945,6 +859,83 @@
   <div id="lightbox-modal" class="fixed inset-0 bg-black/90 z-50 hidden items-center justify-center p-3" onclick="closeLightbox()">
     <button type="button" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/20 text-white font-black text-lg flex items-center justify-center">✕</button>
     <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[88vh] rounded-xl object-contain">
+  </div>
+
+  <!-- POPUP BỐC THĂM LÌ XÌ MAY MẮN (TỰ HIỆN SAU 8 GIÂY) -->
+  <div id="lixi-modal" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 hidden items-center justify-center p-3.5">
+    <div class="relative w-full max-w-[380px] rounded-3xl overflow-hidden bg-gradient-to-b from-[#8B0000] via-[#B91C1C] to-[#7F1D1D] border-2 border-amber-300 shadow-[0_20px_60px_rgba(0,0,0,0.65)] text-white p-4 pt-5 pop-in">
+      <button type="button" onclick="closeLixiModal()" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-black/30 hover:bg-black/50 text-amber-200 font-bold text-sm flex items-center justify-center transition" aria-label="Đóng popup lì xì">✕</button>
+
+      <div class="text-center space-y-1.5 px-2">
+        <span class="inline-flex items-center gap-1 bg-amber-400 text-[#0B132B] text-[10.5px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-md">
+          🧧 CHƯƠNG TRÌNH TRI ÂN • 100% CÓ QUÀ
+        </span>
+        <h3 class="text-[22px] font-black text-amber-200 leading-tight drop-shadow pt-0.5">
+          BỐC THĂM LÌ XÌ MAY MẮN
+        </h3>
+        <p class="text-[12px] text-amber-50 leading-relaxed">
+          Chạm chọn <strong class="text-amber-300">1 bao lì xì</strong> để nhận ngay <strong class="text-amber-300">50K – 100K</strong> (trừ thẳng vào đơn) hoặc <strong class="text-amber-300">Freeship Toàn Quốc</strong>!
+        </p>
+      </div>
+
+      <!-- 4 Bao Lì Xì -->
+      <div id="lixi-grid" class="mt-4 grid grid-cols-2 gap-2.5">
+        <button type="button" onclick="pickLixi(0)" data-lixi-idx="0" class="lixi-card group bg-gradient-to-b from-red-500 to-red-700 border-2 border-amber-300 rounded-2xl p-2.5 text-center shadow-lg active:scale-95 transition flex flex-col items-center justify-between min-h-[112px] animate-wiggle">
+          <div class="w-9 h-9 rounded-full bg-amber-300 text-red-700 font-black text-[16px] flex items-center justify-center shadow-inner border-2 border-amber-100">
+            福
+          </div>
+          <div class="mt-1.5">
+            <span class="block text-[11.5px] font-black text-amber-200">LÌ XÌ #1</span>
+            <span class="inline-block mt-1 bg-amber-400 text-[#0B132B] text-[10px] font-black px-2.5 py-0.5 rounded-full">Mở Ngay</span>
+          </div>
+        </button>
+
+        <button type="button" onclick="pickLixi(1)" data-lixi-idx="1" class="lixi-card group bg-gradient-to-b from-red-500 to-red-700 border-2 border-amber-300 rounded-2xl p-2.5 text-center shadow-lg active:scale-95 transition flex flex-col items-center justify-between min-h-[112px] animate-wiggle" style="animation-delay: 0.2s;">
+          <div class="w-9 h-9 rounded-full bg-amber-300 text-red-700 font-black text-[16px] flex items-center justify-center shadow-inner border-2 border-amber-100">
+            祿
+          </div>
+          <div class="mt-1.5">
+            <span class="block text-[11.5px] font-black text-amber-200">LÌ XÌ #2</span>
+            <span class="inline-block mt-1 bg-amber-400 text-[#0B132B] text-[10px] font-black px-2.5 py-0.5 rounded-full">Mở Ngay</span>
+          </div>
+        </button>
+
+        <button type="button" onclick="pickLixi(2)" data-lixi-idx="2" class="lixi-card group bg-gradient-to-b from-red-500 to-red-700 border-2 border-amber-300 rounded-2xl p-2.5 text-center shadow-lg active:scale-95 transition flex flex-col items-center justify-between min-h-[112px] animate-wiggle" style="animation-delay: 0.4s;">
+          <div class="w-9 h-9 rounded-full bg-amber-300 text-red-700 font-black text-[16px] flex items-center justify-center shadow-inner border-2 border-amber-100">
+            壽
+          </div>
+          <div class="mt-1.5">
+            <span class="block text-[11.5px] font-black text-amber-200">LÌ XÌ #3</span>
+            <span class="inline-block mt-1 bg-amber-400 text-[#0B132B] text-[10px] font-black px-2.5 py-0.5 rounded-full">Mở Ngay</span>
+          </div>
+        </button>
+
+        <button type="button" onclick="pickLixi(3)" data-lixi-idx="3" class="lixi-card group bg-gradient-to-b from-red-500 to-red-700 border-2 border-amber-300 rounded-2xl p-2.5 text-center shadow-lg active:scale-95 transition flex flex-col items-center justify-between min-h-[112px] animate-wiggle" style="animation-delay: 0.6s;">
+          <div class="w-9 h-9 rounded-full bg-amber-300 text-red-700 font-black text-[16px] flex items-center justify-center shadow-inner border-2 border-amber-100">
+            安
+          </div>
+          <div class="mt-1.5">
+            <span class="block text-[11.5px] font-black text-amber-200">LÌ XÌ #4</span>
+            <span class="inline-block mt-1 bg-amber-400 text-[#0B132B] text-[10px] font-black px-2.5 py-0.5 rounded-full">Mở Ngay</span>
+          </div>
+        </button>
+      </div>
+
+      <!-- Khung Kết Quả Lì Xì trong Popup -->
+      <div id="lixi-result-box" class="hidden mt-3.5 bg-white text-[#0B132B] rounded-2xl p-3.5 border-2 border-amber-400 shadow-xl pop-in">
+        <div class="flex items-start gap-3">
+          <div class="w-10 h-10 rounded-xl bg-red-100 text-red-600 flex items-center justify-center text-xl shrink-0">🎉</div>
+          <div class="flex-1 min-w-0">
+            <p class="text-[10.5px] font-extrabold uppercase text-red-600">Chúc mừng bạn đã bốc trúng!</p>
+            <h4 id="lixi-result-title" class="text-[15.5px] font-black text-[#0B132B] leading-snug"></h4>
+            <p id="lixi-result-desc" class="text-[11.5px] text-slate-600 mt-0.5 leading-snug"></p>
+          </div>
+        </div>
+        <button type="button" onclick="applyLixiAndScroll()" class="mt-3 w-full py-3 rounded-xl bg-gradient-to-r from-orange-500 via-orange-600 to-red-600 text-white font-black text-[13px] flex items-center justify-center gap-1.5 shadow-md active:scale-[0.98] transition">
+          <span>ÁP DỤNG ƯU ĐÃI &amp; ĐẶT HÀNG NGAY →</span>
+        </button>
+      </div>
+    </div>
   </div>
 
   <!-- MODAL THÔNG BÁO ĐẶT HÀNG THÀNH CÔNG -->
@@ -1084,17 +1075,17 @@
         card.disabled = true;
         const item = board[i] || LIXI_POOL[i];
         if (i === pickedIndex) {
-          card.className = 'lixi-card bg-gradient-to-b from-amber-300 to-amber-400 text-[#0B132B] border-2 border-white rounded-2xl p-2 text-center shadow-xl scale-[1.03] transition flex flex-col items-center justify-center min-h-[124px]';
+          card.className = 'lixi-card bg-gradient-to-b from-amber-300 to-amber-400 text-[#0B132B] border-2 border-white rounded-2xl p-2.5 text-center shadow-xl scale-[1.03] transition flex flex-col items-center justify-center min-h-[112px]';
           card.innerHTML = `
             <span class="text-[9.5px] font-black uppercase bg-red-600 text-white px-2 py-0.5 rounded-full">ĐÃ CHỌN</span>
-            <span class="mt-2 text-[14px] font-black leading-tight text-red-700">${item.shortLabel}</span>
+            <span class="mt-2 text-[14.5px] font-black leading-tight text-red-700">${item.shortLabel}</span>
             <span class="mt-1 text-[9.5px] font-bold text-[#0B132B]">✓ Đã áp dụng</span>
           `;
         } else {
-          card.className = 'lixi-card bg-red-900/60 text-amber-200/80 border border-amber-300/30 rounded-2xl p-2 text-center opacity-75 flex flex-col items-center justify-center min-h-[124px]';
+          card.className = 'lixi-card bg-red-900/60 text-amber-200/80 border border-amber-300/30 rounded-2xl p-2.5 text-center opacity-75 flex flex-col items-center justify-center min-h-[112px]';
           card.innerHTML = `
             <span class="text-[9px] font-bold uppercase text-amber-200/70">Bao #${i + 1}</span>
-            <span class="mt-1.5 text-[12px] font-extrabold leading-tight">${item.shortLabel}</span>
+            <span class="mt-1.5 text-[12.5px] font-extrabold leading-tight">${item.shortLabel}</span>
           `;
         }
       });
@@ -1168,6 +1159,45 @@
 
       if (summaryTotalEl) summaryTotalEl.textContent = formatVND(finalPrice);
     }
+
+    function openLixiModal() {
+      const modal = document.getElementById('lixi-modal');
+      if (!modal) return;
+      if (currentLixi) renderLixiState();
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeLixiModal() {
+      const modal = document.getElementById('lixi-modal');
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+      try { sessionStorage.setItem('rowanto_d10_lixi_dismissed', '1'); } catch (e) {}
+    }
+
+    function applyLixiAndScroll() {
+      closeLixiModal();
+      trackCTAClick('Lixi Popup Apply');
+      const orderSec = document.getElementById('order-section');
+      if (orderSec) orderSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    // Tự động bật Popup Bốc Thăm Lì Xì sau 8 giây khi vào trang
+    (function scheduleLixiPopup() {
+      setTimeout(() => {
+        if (currentLixi) return;
+        try {
+          if (sessionStorage.getItem('rowanto_d10_lixi_dismissed') === '1') return;
+        } catch (e) {}
+        const otherOpen = ['lightbox-modal', 'success-modal', 'admin-modal'].some(id => {
+          const el = document.getElementById(id);
+          return el && !el.classList.contains('hidden');
+        });
+        if (!otherOpen) openLixiModal();
+      }, 8000);
+    })();
 
     loadSavedLixi();
     updateFormSummary();
